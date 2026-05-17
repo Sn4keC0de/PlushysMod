@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "plushysmod:block/keroppi", "y": 180},
+    "facing=east":  { "model": "plushysmod:block/keroppi", "y": 270 },
+    "facing=south": { "model": "plushysmod:block/keroppi"},
+    "facing=west":  { "model": "plushysmod:block/keroppi", "y": 90 }
+  }
+}

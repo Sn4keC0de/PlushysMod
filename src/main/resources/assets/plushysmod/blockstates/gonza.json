@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "plushysmod:block/gonza"},
+    "facing=east":  { "model": "plushysmod:block/gonza", "y": 90 },
+    "facing=south": { "model": "plushysmod:block/gonza", "y": 180},
+    "facing=west":  { "model": "plushysmod:block/gonza", "y": 270 }
+  }
+}

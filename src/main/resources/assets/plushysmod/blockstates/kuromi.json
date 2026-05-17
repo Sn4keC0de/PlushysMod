@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "plushysmod:block/kuromi", "y": 180},
+    "facing=east":  { "model": "plushysmod:block/kuromi", "y": 270 },
+    "facing=south": { "model": "plushysmod:block/kuromi"},
+    "facing=west":  { "model": "plushysmod:block/kuromi", "y": 90 }
+  }
+}

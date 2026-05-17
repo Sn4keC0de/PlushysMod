@@ -1,0 +1,22 @@
+{
+  "plush_noise": {
+    "sounds": [
+      {
+        "name": "plushysmod:plush_noise",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "gemi": {
+    "sounds": [
+      {
+        "name": "plushysmod:gemi",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  }
+}

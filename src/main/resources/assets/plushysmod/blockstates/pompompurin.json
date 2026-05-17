@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "plushysmod:block/pompompurin", "y": 180},
+    "facing=east":  { "model": "plushysmod:block/pompompurin", "y": 270 },
+    "facing=south": { "model": "plushysmod:block/pompompurin"},
+    "facing=west":  { "model": "plushysmod:block/pompompurin", "y": 90 }
+  }
+}

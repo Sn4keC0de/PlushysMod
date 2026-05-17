@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "plushysmod:block/usahana", "y": 180},
+    "facing=east":  { "model": "plushysmod:block/usahana", "y": 270 },
+    "facing=south": { "model": "plushysmod:block/usahana"},
+    "facing=west":  { "model": "plushysmod:block/usahana", "y": 90 }
+  }
+}

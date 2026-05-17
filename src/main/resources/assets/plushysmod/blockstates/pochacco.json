@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "plushysmod:block/pochacco", "y": 180},
+    "facing=east":  { "model": "plushysmod:block/pochacco", "y": 270 },
+    "facing=south": { "model": "plushysmod:block/pochacco"},
+    "facing=west":  { "model": "plushysmod:block/pochacco", "y": 90 }
+  }
+}

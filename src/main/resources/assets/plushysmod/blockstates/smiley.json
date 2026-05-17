@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "plushysmod:block/smiley"},
+    "facing=east":  { "model": "plushysmod:block/smiley", "y": 90 },
+    "facing=south": { "model": "plushysmod:block/smiley", "y": 180},
+    "facing=west":  { "model": "plushysmod:block/smiley", "y": 270 }
+  }
+}
